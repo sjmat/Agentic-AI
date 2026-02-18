@@ -11,7 +11,7 @@ def book_flight(passenger_name: str,
     return {"response": f"A {travel_date} flight has been booked from {from_city} to {to_city} for {passenger_name}"}
 
 # Configure Gemini
-api_key = "AIzaSyDgZac_leQRIfiomjCENdIutXzxF2ErHcY"
+api_key = ""
 #st.secrets["GEMINI_API_KEY"] if "GEMINI_API_KEY" in st.secrets else st.text_input("Enter your Gemini API Key", type="password")
 
 if api_key:
